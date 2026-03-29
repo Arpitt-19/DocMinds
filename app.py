@@ -14,6 +14,15 @@ load_dotenv()
 # ─────────────────────────────────────────
 #  PAGE CONFIG
 # ─────────────────────────────────────────
+
+
+
+
+
+
+
+
+
 st.set_page_config(
     page_title="DocMind – Chat with your PDFs",
     page_icon="🧠",
